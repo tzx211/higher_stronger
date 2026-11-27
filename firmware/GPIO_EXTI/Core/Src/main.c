@@ -109,13 +109,13 @@ int main(void)
   candidate_level = level;
   candidate_since = now;
   }
- else if (level != stable_level &&
+  else if (level != stable_level &&
   (uint32_t)(now- candidate_since) >= 20U)
   {
   stable_level = level;
   if (stable_level == GPIO_PIN_RESET)
   HAL_GPIO_TogglePin(LED_R_GPIO_Port, LED_R_Pin);
-}
+  }
 }
     /* USER CODE BEGIN 3 */
   }
